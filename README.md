@@ -1,12 +1,12 @@
-## Exporing Coffee Sales EDA & Regression Models
+# What Drives Coffee Sales? An Exploratory and Predictive Analysis
 
-### 1. Project Overview
+## 1. Project Overview
 
 This project explores coffee sales data end‑to‑end: cleaning raw transactional data, performing exploratory data analysis (EDA), and building a baseline linear regression model to understand what drives sales performance.
 
 The notebook is written as a narrative analysis, mixing business questions, visual exploration, and statistical reasoning. The goal is not just prediction, but insight.
 
-### 2. Dataset
+## 2. Dataset
 
 Source: Coffee_sales.csv
 
@@ -16,19 +16,19 @@ The dataset contains transactional‑level coffee sales data with variables cove
 - Pricing and quantity
 - Time‑based features (dates, months, trends)
 
-### 3. Tools & Libraries
+## 3. Tools & Libraries
 - Python
 - Pandas & NumPy (data manipulation)
 - Matplotlib & Seaborn (visualization)
 - Scikit‑learn (linear regression modeling)
 
-### 4. Analysis Workflow
+## 4. Analysis Workflow
 
-#### 4.1. Introduction & Problem Framing
+### 4.1. Introduction & Problem Framing
 
 The notebook starts with a clear framing of the business problem: understanding historical coffee sales patterns and identifying factors that influence revenue.
 
-#### 4.2 Data Loading & Sanity Checks
+### 4.2 Data Loading & Sanity Checks
 Key steps:
 - Load the dataset
 - Inspect shape, data types, and head of the table
@@ -36,7 +36,7 @@ Key steps:
 
 This step ensures the analysis is built on reliable data.
 
-#### 4.3 Exploratory Data Analysis (EDA)
+### 4.3 Exploratory Data Analysis (EDA)
 
 The EDA focuses on understanding what sells, when it sells, and how revenue is generated. Each visualization here is used to answer a specific business question rather than plotting for its own sake.
 
@@ -165,7 +165,7 @@ This chart summarizes total revenue generated in each quarter of 2024.
 - Q4 significantly outperforms earlier quarters.
 - Indicates either seasonal demand, business expansion, or both.
 
-#### 4.4 Predictive Models
+### 4.4 Predictive Models
 
 The modeling section focuses on building simple, interpretable baseline models rather than optimizing for prediction accuracy. The intent is to test whether time of day alone meaningfully explains sales behavior.
 
